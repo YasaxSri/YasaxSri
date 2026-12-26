@@ -1,23 +1,46 @@
-# <img src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/jolu3g.webp" width="40" style="vertical-align:middle;"> Hello, I'm **YasasSri** <img src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/u9p1bn.webp" width="30" style="vertical-align:middle;">
+<div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c9a7&height=200&section=header&text=YasasSri&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Developer%20%E2%80%A2%20Designer&descAlignY=57" width="100%" alt="YasasSri: Developer, Designer" />
 
-## <img src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/o4x9bh.webp" width="30" style="vertical-align:middle;" alt="About Me emoji"> About Me
-<img align="right" src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/q0ekbt.webp" width="140" alt="Cool GIF">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Hello%2C+world!+I'm+YasasSri;Python+%7C+JavaScript+%7C+AI;I+turn+coffee+into+code+%E2%98%95" alt="Typing introduction" />
 
-- 👨‍💻 **Developer & Learner:** Python, JavaScript, AI, and Automation  
-- 🎨 **Passion:** Turning ideas into functional, fun, and beautiful code  
-- 🌍 **From:** Sri Lanka 🌴  
-- ☕ **Fun Fact:** I turn coffee into code and ideas into reality.  
-- 🤖 **Hobby:** Building bots, web apps & automation tools  
+</div>
 
----
-## <img src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/qdnt7n.webp" width="30" style="vertical-align:middle;" alt="GitHub In Action emoji"> GitHub In Action
+## <img src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/o4x9bh.webp" width="30" alt=""> About Me
+
+<img align="right" src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/q0ekbt.webp" width="180" alt="Animated coding GIF">
+
+```python
+class YasasSri:
+    location  = "Sri Lanka 🌴"
+    role      = ["Developer", "Learner"]
+    focus     = ["Python", "JavaScript", "AI", "Automation"]
+    building  = ["Bots", "Web apps", "Automation tools"]
+    passion   = "Turning ideas into functional, fun, beautiful code"
+    fun_fact  = "I turn coffee into code and ideas into reality ☕"
+```
+
+<br clear="right">
+
+## 🛠️ Tech Toolbox
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YasaxSri&show_icons=true&theme=radical&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YasaxSri&layout=compact&theme=radical" width="48%" />
+  <img src="https://skillicons.dev/icons?i=py,js,git,github,vscode&theme=dark" alt="Python, JavaScript, Git, GitHub, VS Code" />
+</p>
+
+## <img src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/qdnt7n.webp" width="30" alt=""> GitHub in Action
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=YasaxSri&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=YasaxSri&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages" />
+</p>
 
 ---
 
-> "The best code is the one you haven’t written yet… until you turn ideas into reality." 🌟
+<div align="center">
+
+> *“The best code is the one you haven’t written yet… until you turn ideas into reality.”* 🌟
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,50:2c5364,100:0f2027&height=110&section=footer" width="100%" alt="" />
+
+</div>
