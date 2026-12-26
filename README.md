@@ -12,12 +12,12 @@
 
 ```python
 class YasasSri:
-    location  = "Sri Lanka 🌴"
+    location  = "Sri Lanka"
     role      = ["Developer", "Learner"]
     focus     = ["Python", "JavaScript", "AI", "Automation"]
     building  = ["Bots", "Web apps", "Automation tools"]
     passion   = "Turning ideas into functional, fun, beautiful code"
-    fun_fact  = "I turn coffee into code and ideas into reality ☕"
+    fun_fact  = "I turn coffee into code and ideas into reality"
 ```
 
 <br clear="right">
