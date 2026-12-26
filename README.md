@@ -39,7 +39,7 @@ class YasasSri:
 
 <div align="center">
 
-> *“The best code is the one you haven’t written yet… until you turn ideas into reality.”* 🌟
+> *“The best code is the one you haven’t written yet… until you turn ideas into reality.”*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,50:2c5364,100:0f2027&height=110&section=footer" width="100%" alt="" />
 
