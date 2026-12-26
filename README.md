@@ -24,9 +24,29 @@ class YasasSri:
 
 ## 🛠️ Tech Toolbox
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,git,github,vscode&theme=dark" alt="Python, JavaScript, Git, GitHub, VS Code" />
-</p>
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,bash&theme=dark" alt="Languages icons" />
+
+**Web and Backend**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi,tailwind&theme=dark" alt="Web and Backend icons" />
+
+**Data and AI**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,mongodb,mysql,sqlite&theme=dark" alt="Data and AI icons" />
+
+**Adobe Design**
+
+<img src="https://skillicons.dev/icons?i=ps,ai,pr,ae,xd&theme=dark" alt="Photoshop, Illustrator, Premiere Pro, After Effects, XD" />
+
+**Tools and Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,docker,linux,postman,vercel&theme=dark" alt="Tools and Platforms icons" />
+
+</div>
 
 ## <img src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/qdnt7n.webp" width="30" alt=""> GitHub in Action
 
@@ -39,7 +59,7 @@ class YasasSri:
 
 <div align="center">
 
-> *“The best code is the one you haven’t written yet… until you turn ideas into reality.”*
+> *“The best code is the one you haven’t written yet… until you turn ideas into reality.”* 🌟
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,50:2c5364,100:0f2027&height=110&section=footer" width="100%" alt="" />
 
