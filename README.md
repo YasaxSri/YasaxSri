@@ -8,7 +8,7 @@
 
 ## <img src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/o4x9bh.webp" width="30" alt=""> About Me
 
-<img align="right" src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/q0ekbt.webp" width="180" alt="Animated coding GIF">
+<img align="right" src="https://raw.githubusercontent.com/YasaxSri/YasaxSri/main/assets/images/webp/q0ekbt.webp" width="174" alt="Animated coding GIF">
 
 ```python
 class YasasSri:
